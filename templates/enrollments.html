@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>My Enrollments</h2>
+<ul class="list-group">
+  {% for e in enrollments %}
+  <li class="list-group-item">{{ e.course.title }} - Enrolled on {{ e.timestamp.strftime('%Y-%m-%d %H:%M') }}</li>
+  {% endfor %}
+</ul>
+{% endblock %}
